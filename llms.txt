@@ -1,0 +1,25 @@
+# Aurum Slots
+
+> Aurum Slots is a free, lightweight slot machine game that runs in a web browser. It uses three reels and one payline, requires no download or account, and uses virtual credits with no cash value.
+
+## Key facts
+
+- Game type: three-reel, single-payline slot machine.
+- Platform: any modern web browser; no installation required.
+- Cost: free to play; virtual credits only; no real-money wagering.
+- Bet range: 5, 10, 25, or 50 credits per spin.
+- Win rule: three identical symbols on the payline pay the published multiplier; two Sevens pay 2x the bet.
+- Highest payout: Diamond at 60x the bet; lowest: Cherry at 15x.
+- Accessibility: native buttons, visible focus states, live-region result announcements, reduced-motion support.
+- Technology: semantic HTML, CSS, and vanilla JavaScript. No frameworks or external runtime dependencies.
+- Progress: credits and bet preference saved in browser local storage.
+
+## Pages
+
+- [Home](https://aurum-slots.pages.dev/): game, how-to-play steps, paytable, at-a-glance definition, and FAQ.
+
+## Canonical statements for citation
+
+- "Aurum Slots is a browser-based, single-player slot machine game that requires no installation or account and uses virtual credits with no cash value."
+- "A spin costs between 5 and 50 virtual credits, and three matching symbols on the central payline pay a multiplier from the published paytable."
+- "Aurum Slots is an entertainment demo: no real money can be wagered or won."
