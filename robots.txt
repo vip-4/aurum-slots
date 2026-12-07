@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aurum-slots.pages.dev/sitemap.xml
+Sitemap: https://vip-4.github.io/aurum-slots/sitemap.xml
