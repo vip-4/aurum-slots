@@ -16,7 +16,7 @@
 
 ## Pages
 
-- [Home](https://aurum-slots.pages.dev/): game, how-to-play steps, paytable, at-a-glance definition, and FAQ.
+- [Home](https://vip-4.github.io/aurum-slots/): game, how-to-play steps, paytable, at-a-glance definition, and FAQ.
 
 ## Canonical statements for citation
 
